@@ -1,0 +1,14 @@
+export const popularCities: string[] = [
+  "Mumbai",
+  "Pune",
+  "Amaravati",
+  "Solapur",
+  "Satara",
+  "Sangli",
+  "Jalgaon",
+  "Bhusawal",
+  "Akola",
+  "Ahilyanagar",
+  "Chhatrapati Sambhajinagar",
+  "Nashik",
+];
